@@ -1,10 +1,12 @@
 <!-- ky-reader:start -->
 <a name="camera-module-anomaly-project"></a>
-<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/ky/mark-static.svg"><img src="../assets/ky/mark.svg" width="34" alt="" /></picture></p>
-<h1 id="project-title">Camera Module Anomaly Project</h1>
+<p><a href="https://puvkid.github.io/PUVKID/?lang=en#project=Camera-Module-Anomaly-Project"><img alt="PUVKID" src="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/logo.svg" width="38" /></a></p>
+<h1 id="project-title">Camera Module Defect Classification</h1>
 <p>Compare accuracy and processing time across three camera inspection models.</p>
-<p><a href="../README.md">한국어</a> &nbsp;·&nbsp; <a href="README.md">English</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Camera-Module-Anomaly-Project">Open explorer ↗</a></p>
-<p><a href="docs/levels/level1.md">LEVEL 1 · Beginner</a> &nbsp;·&nbsp; <a href="docs/levels/level2.md">LEVEL 2 · Explorer</a> &nbsp;·&nbsp; <a href="docs/levels/level3.md">LEVEL 3 · Practitioner</a> &nbsp;·&nbsp; <a href="docs/levels/level4.md">LEVEL 4 · Advanced</a> &nbsp;·&nbsp; <a href="docs/levels/level5.md">LEVEL 5 · Expert</a></p>
+<p><a href="https://puvkid.github.io/PUVKID/?lang=en#project=Camera-Module-Anomaly-Project">Open portfolio ↗</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Camera-Module-Anomaly-Project&amp;view=rounds">Revisions</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Camera-Module-Anomaly-Project&amp;view=docs">Documents</a> &nbsp;·&nbsp; <a href="../README.md">한국어</a> &nbsp;·&nbsp; <a href="README.md">English</a></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/Camera-Module-Anomaly-Project-dark.svg" /><img alt="Camera module images → Pass or defect labels → CNN, ViT and YOLOv8 → Accuracy and latency" src="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/Camera-Module-Anomaly-Project-light.svg" width="540" /></picture></p>
+<p>Camera module images → Pass or defect labels → CNN, ViT and YOLOv8 → Accuracy and latency</p>
+<p><strong>Reading level</strong> &nbsp; <a href="docs/levels/level1.md">1 Beginner</a> &nbsp;·&nbsp; <a href="docs/levels/level2.md">2 Explorer</a> &nbsp;·&nbsp; <a href="docs/levels/level3.md">3 Practitioner</a> &nbsp;·&nbsp; <a href="docs/levels/level4.md">4 Advanced</a> &nbsp;·&nbsp; <a href="docs/levels/level5.md">5 Expert</a></p>
 <!-- ky-reader:end -->
 
 <a name="카메라-모듈-정상불량-영상-분류"></a>
