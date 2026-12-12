@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="final-paper.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Camera-Module-Anomaly-Project&amp;view=doc&amp;file=docs%2Fversions%2Ffinal-paper.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="#reading-level-1"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="#reading-level-2"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="#reading-level-3"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="#reading-level-4"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="#reading-level-5"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="final-paper.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Camera-Module-Anomaly-Project&amp;view=doc&amp;file=docs%2Fversions%2Ffinal-paper.md">웹에서 보기 ↗</a></p>
+<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 <a id="-최종-원고--카메라-모듈-정상불량-분류"></a>
@@ -22,8 +21,6 @@
 <summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
 
 <a id="reading-level-1"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 1 - Beginner
 
@@ -51,12 +48,11 @@
 | <a id="layout18-table-1-row-2"></a> YOLOv8·ViT·자체 CNN | 세 모델 모두 사진 전체를 정상/불량으로 분류합니다.<br>볼 위치를 찾는 탐지 결과와 구분합니다.<br>금속 표면 흠집·오염의 예시가 모든 결함 종류를 포괄하지는 않습니다. |
 | <a id="layout18-table-1-row-3"></a> 정확도·정밀도·재현율·F1 | 정확도는 전체 판정, 정밀 도는 불량으로 지목한 것의 적중, 재현율은 실제 불량을 찾은 정도를 봅니다.<br>F1은 정밀도와 재현율을 함께 요약하지만 오류 종류를 없애지는 않습니다. |
 
-
 <a id="semantic-models-level-1"></a>
 
 ### LEVEL 1 · 입력 크기와 학습 설정의 의미
 
-**사진을 크게 보는 모델과 작게 보는 모델은 받는 정보량부터 다를 수 있습니다. 64와 224×224를 같은 입력이라고 읽지 마세요.**
+사진을 크게 보는 모델과 작게 보는 모델은 받는 정보량부터 다를 수 있습니다. 64와 224×224를 같은 입력이라고 읽지 마세요.
 
 한 번에 보는 묶음과 전체 반복 한도, 중간에 멈추는 규칙을 따로 확인하면 학습 설정의 뜻을 이해할 수 있습니다.
 
@@ -67,12 +63,11 @@
 | <a id="layout18-table-2-row-3"></a> ViT 224×224·google/vit-base-patch16-224-in21k | 사전 학습된 Vision Transformer를 분류에 이용합니다.<br>YOLO 입력 64와 같게 줄인 사진의 비교가 아닙니다. |
 | <a id="layout18-table-2-row-4"></a> 자체 CNN 224×224·합성곱/풀링 3 블록·완전연결층 | 합성곱이 무늬를 찾고 풀링이 공간 정보를 줄인 뒤 완전 연결층이 분류합니다.<br>원고의 구성 설명이며 실행 패키지가 제공됐다는 뜻은 아닙니다. |
 
-
 <a id="semantic-cost-level-1"></a>
 
 ### LEVEL 1 · F1·속도·용량을 함께 읽기
 
-**정답을 잘 맞추는 정도, 한 번 처리하는 데 걸리는 시간, 저장에 필요한 크기는 다른 질문입니다.**
+정답을 잘 맞추는 정도, 한 번 처리하는 데 걸리는 시간, 저장에 필요한 크기는 다른 질문입니다.
 
 F1 0.972를 처리 시간이나 생산 라인 정확도로 바꾸지 않습니다. 먼저 세 모델의 같은 열을 비교하고 원고 표의 보고값이라는 점을 확인하세요.
 
@@ -82,7 +77,6 @@ F1 0.972를 처리 시간이나 생산 라인 정확도로 바꾸지 않습니�
 | <a id="layout18-table-3-row-2"></a> 같은 보고의 ViT | F1 0.958·28ms·약 380MB입니다.<br>더 큰 모델이 이 표에서 더 높은 F1을 얻은 것은 아닙니다. |
 | <a id="layout18-table-3-row-3"></a> 같은 보고의 CNN | F1 0.943·22ms·약 4MB입니다.<br>작은 저장 크기와 분류 지표를 함께 비교하되 다른 장비에서도 이 시간이 유지된다고 보장하지 않습니다. |
 | <a id="layout18-table-3-row-4"></a> 자료 범위 | 원고 PDF와 같은 판의 편집 원본은 로컬에 보존하며 공개하지 않습니다. 공개 문서는 연구 방법·보고값·한계를 설명합니다.<br>제조 원영상 전체·가중치·학습 로그·완성된 검사 실행 패키지는 제공하지 않습니다. |
-
 
 <a id="semantic-conflicts-level-1"></a>
 
@@ -98,7 +92,6 @@ F1 0.972를 처리 시간이나 생산 라인 정확도로 바꾸지 않습니�
 | <a id="layout18-table-4-row-2"></a> ViT 조기종료·시간 | 조기종료를 적용했다는 문장과 제거했다는 구현 설명이 함께 있습니다.<br>시간 그래프와 표에도 차이가 있어 인용 위치를 함께 확인합니다. |
 | <a id="layout18-table-4-row-3"></a> 원고 코드 조각 | 데이터 폴더 삭제·재생성을 설명하는 부분이 있습니다.<br>원본 자료가 있는 경로에서 그대로 실행하지 말고 코드의 경로와 실제 제공 범위를 먼저 확인해야 합니다. |
 | <a id="layout18-table-4-row-4"></a> 후속 과제 | 다른 공정·조명·배경, 다중 결함 분류, 생산라인 연동, 경량화·양자화는 추가 검증 대상입니다.<br>원고의 80:20 내부 검증으로 완료 처리하지 않습니다. |
-
 
 <!-- semantic-revision17:level-1:end -->
 
@@ -116,7 +109,6 @@ F1 0.972를 처리 시간이나 생산 라인 정확도로 바꾸지 않습니�
 | <a id="layout18-table-5-row-2"></a> YOLOv8 분류 | 원고의 학습 호출은 imgsz64·batch32·최대 3000epoch·patience100을 사용합니다. |
 | <a id="layout18-table-5-row-3"></a> ViT와 CNN 비교 | 사전 학습 ViT와 합성곱·풀링·완전 연결층 CNN을 분류 지표로 비교합니다. |
 | <a id="layout18-table-5-row-4"></a> 성능과 비용 해석 | 정확도·정밀도·재현율·F1과 처리 시간·모델 크기를 함께 제시합니다. |
-
 
 카메라 모듈 사진 한 장을 보고 정상(OK)과 불량(NG)을 구분하는 연구입니다. 사진에서 볼의 위치를 찾는 다른 연구와 달리, 여기서는 사진 전체에 어느 분류 이름을 붙이는지 비교합니다. **공개 자료는 모델 비교 연구 설명**이며 완성된 공장 검사 앱은 아닙니다.
 
@@ -192,15 +184,12 @@ F1은 잘 맞춘 정도를 한 숫자로 살피는 지표이며 1에 가까울�
 
 [표·코드·실행 설정·파일 전체 비교를 포함한 공통 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 2 - Explorer
 
@@ -218,7 +207,7 @@ F1은 잘 맞춘 정도를 한 숫자로 살피는 지표이며 1에 가까울�
 
 ### LEVEL 2 · 자료 분할과 세 분류기의 비교
 
-**세 분류기에 같은 정상·불량 문제를 맡기고 지표·시간·크기를 함께 읽는 구성입니다.**
+세 분류기에 같은 정상·불량 문제를 맡기고 지표·시간·크기를 함께 읽는 구성입니다.
 
 분할은 모델을 배우게 하는 단계와 성능을 살피는 단계를 연결합니다. 같은 데이터 비율을 썼다는 사실만으로 입력 전처리까지 같다고 결론낼 수는 없습니다.
 
@@ -227,7 +216,6 @@ F1은 잘 맞춘 정도를 한 숫자로 살피는 지표이며 1에 가까울�
 | <a id="layout18-table-10-row-1"></a> 약 2,000장 OK/NG·80:20 | OK 는 정상, NG는 불량입니다.<br>사진의 약 80%는 모델이 규칙을 배우는 데, 나머지 약 20%는 그 규칙을 확인하는 데 씁니다.<br>별도 외부 공장 시험을 뜻하지 않습니다. |
 | <a id="layout18-table-10-row-2"></a> YOLOv8·ViT·자체 CNN | 세 모델 모두 사진 전체를 정상/불량으로 분류합니다.<br>볼 위치를 찾는 탐지 결과와 구분합니다.<br>금속 표면 흠집·오염의 예시가 모든 결함 종류를 포괄하지는 않습니다. |
 | <a id="layout18-table-10-row-3"></a> 정확도·정밀도·재현율·F1 | 정확도는 전체 판정, 정밀 도는 불량으로 지목한 것의 적중, 재현율은 실제 불량을 찾은 정도를 봅니다.<br>F1은 정밀도와 재현율을 함께 요약하지만 오류 종류를 없애지는 않습니다. |
-
 
 <a id="semantic-models-level-2"></a>
 
@@ -241,7 +229,6 @@ YOLO 분류기, 사전 학습 ViT, 자체 CNN은 정상·불량이라는 같은 
 | <a id="layout18-table-11-row-2"></a> 최대 3,000epoch·patience100 | epoch 는 학습 자료를 반복해 보는 단위입니다. 3,000은 최대 반복 한도이고 patience100은 개선을 기다린 뒤 일찍 멈추는 설정입니다.<br>실제 3,000회를 모두 완료했다는 뜻은 아닙니다. |
 | <a id="layout18-table-11-row-3"></a> ViT 224×224·google/vit-base-patch16-224-in21k | 사전 학습된 Vision Transformer를 분류에 이용합니다.<br>YOLO 입력 64와 같게 줄인 사진의 비교가 아닙니다. |
 | <a id="layout18-table-11-row-4"></a> 자체 CNN 224×224·합성곱/풀링 3 블록·완전연결층 | 합성곱이 무늬를 찾고 풀링이 공간 정보를 줄인 뒤 완전 연결층이 분류합니다.<br>원고의 구성 설명이며 실행 패키지가 제공됐다는 뜻은 아닙니다. |
-
 
 <a id="semantic-cost-level-2"></a>
 
@@ -258,12 +245,11 @@ CNN은 작고 YOLOv8은 표에서 높은 F1과 짧은 시간을 보고하지만,
 | <a id="layout18-table-12-row-3"></a> 같은 보고의 CNN | F1 0.943·22ms·약 4MB입니다.<br>작은 저장 크기와 분류 지표를 함께 비교하되 다른 장비에서도 이 시간이 유지된다고 보장하지 않습니다. |
 | <a id="layout18-table-12-row-4"></a> 자료 범위 | 원고 PDF와 같은 판의 편집 원본은 로컬에 보존하며 공개하지 않습니다. 공개 문서는 연구 방법·보고값·한계를 설명합니다.<br>제조 원영상 전체·가중치·학습 로그·완성된 검사 실행 패키지는 제공하지 않습니다. |
 
-
 <a id="semantic-conflicts-level-2"></a>
 
 ### LEVEL 2 · 원고 내부 차이와 재실행의 경계
 
-**서술·표·그래프는 같은 실험을 설명해도 내용이 일치하는지 따로 확인해야 합니다.**
+서술·표·그래프는 같은 실험을 설명해도 내용이 일치하는지 따로 확인해야 합니다.
 
 조기종료의 상충은 학습이 언제 끝났는지 해석하는 데 영향을 줍니다. 재현 자료 부재와 현장 일반화 미검증은 서로 다른 한계입니다.
 
@@ -273,7 +259,6 @@ CNN은 작고 YOLOv8은 표에서 높은 F1과 짧은 시간을 보고하지만,
 | <a id="layout18-table-13-row-2"></a> ViT 조기종료·시간 | 조기종료를 적용했다는 문장과 제거했다는 구현 설명이 함께 있습니다.<br>시간 그래프와 표에도 차이가 있어 인용 위치를 함께 확인합니다. |
 | <a id="layout18-table-13-row-3"></a> 원고 코드 조각 | 데이터 폴더 삭제·재생성을 설명하는 부분이 있습니다.<br>원본 자료가 있는 경로에서 그대로 실행하지 말고 코드의 경로와 실제 제공 범위를 먼저 확인해야 합니다. |
 | <a id="layout18-table-13-row-4"></a> 후속 과제 | 다른 공정·조명·배경, 다중 결함 분류, 생산라인 연동, 경량화·양자화는 추가 검증 대상입니다.<br>원고의 80:20 내부 검증으로 완료 처리하지 않습니다. |
-
 
 <!-- semantic-revision17:level-2:end -->
 
@@ -291,7 +276,6 @@ CNN은 작고 YOLOv8은 표에서 높은 F1과 짧은 시간을 보고하지만,
 | <a id="layout18-table-14-row-2"></a> YOLOv8 분류 | 원고의 학습 호출은 imgsz64·batch32·최대 3000epoch·patience100을 사용합니다. |
 | <a id="layout18-table-14-row-3"></a> ViT와 CNN 비교 | 사전 학습 ViT와 합성곱·풀링·완전 연결층 CNN을 분류 지표로 비교합니다. |
 | <a id="layout18-table-14-row-4"></a> 성능과 비용 해석 | 정확도·정밀도·재현율·F1과 처리 시간·모델 크기를 함께 제시합니다. |
-
 
 YOLOv8 분류 모델, 사전 학습 ViT, 직접 구성한 CNN을 같은 정상·불량 문제에서 비교합니다. 탐지 상자의 위치를 평가하는 연구가 아니라 이 진 영상 분류입니다.
 
@@ -373,15 +357,12 @@ YOLOv8 분류 모델, 사전 학습 ViT, 직접 구성한 CNN을 같은 정상·
 
 [표·코드·실행 설정·파일 전체 비교를 포함한 공통 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 3 - Practitioner
 
@@ -399,7 +380,7 @@ YOLOv8 분류 모델, 사전 학습 ViT, 직접 구성한 CNN을 같은 정상·
 
 ### LEVEL 3 · 자료 분할과 세 분류기의 비교
 
-**원고의 데이터 구성에서 약 2,000장과 80:20을 확인하고 모델별 전처리·학습 호출을 결과 표에 대응시키세요.**
+원고의 데이터 구성에서 약 2,000장과 80:20을 확인하고 모델별 전처리·학습 호출을 결과 표에 대응시키세요.
 
 정확도와 F1만 옮기지 말고 정밀 도·재현율도 확인합니다. 원영상 전체가 없으므로 이 분할을 새로 재현한 결과로 보고하지 않습니다.
 
@@ -409,12 +390,11 @@ YOLOv8 분류 모델, 사전 학습 ViT, 직접 구성한 CNN을 같은 정상·
 | <a id="layout18-table-19-row-2"></a> YOLOv8·ViT·자체 CNN | 세 모델 모두 사진 전체를 정상/불량으로 분류합니다.<br>볼 위치를 찾는 탐지 결과와 구분합니다.<br>금속 표면 흠집·오염의 예시가 모든 결함 종류를 포괄하지는 않습니다. |
 | <a id="layout18-table-19-row-3"></a> 정확도·정밀도·재현율·F1 | 정확도는 전체 판정, 정밀 도는 불량으로 지목한 것의 적중, 재현율은 실제 불량을 찾은 정도를 봅니다.<br>F1은 정밀도와 재현율을 함께 요약하지만 오류 종류를 없애지는 않습니다. |
 
-
 <a id="semantic-models-level-3"></a>
 
 ### LEVEL 3 · 입력 크기와 학습 설정의 의미
 
-**원고 학습 호출의 imgsz64·batch32·3000epoch·patience100을 기록하고 ViT/CNN의 224×224 설명과 구분하세요.**
+원고 학습 호출의 imgsz64·batch32·3000epoch·patience100을 기록하고 ViT/CNN의 224×224 설명과 구분하세요.
 
 ViT 사전 학습 식별자와 CNN 3 블록도 함께 남깁니다. 최대 한도를 실제 종료 epoch로 바꾸어 기록하지 않습니다.
 
@@ -424,7 +404,6 @@ ViT 사전 학습 식별자와 CNN 3 블록도 함께 남깁니다. 최대 한�
 | <a id="layout18-table-20-row-2"></a> 최대 3,000epoch·patience100 | epoch 는 학습 자료를 반복해 보는 단위입니다. 3,000은 최대 반복 한도이고 patience100은 개선을 기다린 뒤 일찍 멈추는 설정입니다.<br>실제 3,000회를 모두 완료했다는 뜻은 아닙니다. |
 | <a id="layout18-table-20-row-3"></a> ViT 224×224·google/vit-base-patch16-224-in21k | 사전 학습된 Vision Transformer를 분류에 이용합니다.<br>YOLO 입력 64와 같게 줄인 사진의 비교가 아닙니다. |
 | <a id="layout18-table-20-row-4"></a> 자체 CNN 224×224·합성곱/풀링 3 블록·완전연결층 | 합성곱이 무늬를 찾고 풀링이 공간 정보를 줄인 뒤 완전 연결층이 분류합니다.<br>원고의 구성 설명이며 실행 패키지가 제공됐다는 뜻은 아닙니다. |
-
 
 <a id="semantic-cost-level-3"></a>
 
@@ -441,7 +420,6 @@ ViT 사전 학습 식별자와 CNN 3 블록도 함께 남깁니다. 최대 한�
 | <a id="layout18-table-21-row-3"></a> 같은 보고의 CNN | F1 0.943·22ms·약 4MB입니다.<br>작은 저장 크기와 분류 지표를 함께 비교하되 다른 장비에서도 이 시간이 유지된다고 보장하지 않습니다. |
 | <a id="layout18-table-21-row-4"></a> 자료 범위 | 원고 PDF와 같은 판의 편집 원본은 로컬에 보존하며 공개하지 않습니다. 공개 문서는 연구 방법·보고값·한계를 설명합니다.<br>제조 원영상 전체·가중치·학습 로그·완성된 검사 실행 패키지는 제공하지 않습니다. |
 
-
 <a id="semantic-conflicts-level-3"></a>
 
 ### LEVEL 3 · 원고 내부 차이와 재실행의 경계
@@ -456,7 +434,6 @@ ViT 사전 학습 식별자와 CNN 3 블록도 함께 남깁니다. 최대 한�
 | <a id="layout18-table-22-row-2"></a> ViT 조기종료·시간 | 조기종료를 적용했다는 문장과 제거했다는 구현 설명이 함께 있습니다.<br>시간 그래프와 표에도 차이가 있어 인용 위치를 함께 확인합니다. |
 | <a id="layout18-table-22-row-3"></a> 원고 코드 조각 | 데이터 폴더 삭제·재생성을 설명하는 부분이 있습니다.<br>원본 자료가 있는 경로에서 그대로 실행하지 말고 코드의 경로와 실제 제공 범위를 먼저 확인해야 합니다. |
 | <a id="layout18-table-22-row-4"></a> 후속 과제 | 다른 공정·조명·배경, 다중 결함 분류, 생산라인 연동, 경량화·양자화는 추가 검증 대상입니다.<br>원고의 80:20 내부 검증으로 완료 처리하지 않습니다. |
-
 
 <!-- semantic-revision17:level-3:end -->
 
@@ -474,7 +451,6 @@ ViT 사전 학습 식별자와 CNN 3 블록도 함께 남깁니다. 최대 한�
 | <a id="layout18-table-23-row-2"></a> YOLOv8 분류 | 원고의 학습 호출은 imgsz64·batch32·최대 3000epoch·patience100을 사용합니다. |
 | <a id="layout18-table-23-row-3"></a> ViT와 CNN 비교 | 사전 학습 ViT와 합성곱·풀링·완전 연결층 CNN을 분류 지표로 비교합니다. |
 | <a id="layout18-table-23-row-4"></a> 성능과 비용 해석 | 정확도·정밀도·재현율·F1과 처리 시간·모델 크기를 함께 제시합니다. |
-
 
 원고의 설정과 결과표를 대조해 세 분류기의 차이를 검토하는 자료입니다. 제조 원영상과 학습 가중치가 제공되는 실행 패키지는 아닙니다. 재실행보다 먼저 입력 크기·분할·학습 조건이 모델별로 어떻게 다른지 확인해야 합니다.
 
@@ -552,15 +528,12 @@ ViT 사전 학습 식별자와 CNN 3 블록도 함께 남깁니다. 최대 한�
 
 [표·코드·실행 설정·파일 전체 비교를 포함한 공통 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 4 - Advanced
 
@@ -588,12 +561,11 @@ ViT 사전 학습 식별자와 CNN 3 블록도 함께 남깁니다. 최대 한�
 | <a id="layout18-table-28-row-2"></a> YOLOv8·ViT·자체 CNN | 세 모델 모두 사진 전체를 정상/불량으로 분류합니다.<br>볼 위치를 찾는 탐지 결과와 구분합니다.<br>금속 표면 흠집·오염의 예시가 모든 결함 종류를 포괄하지는 않습니다. |
 | <a id="layout18-table-28-row-3"></a> 정확도·정밀도·재현율·F1 | 정확도는 전체 판정, 정밀 도는 불량으로 지목한 것의 적중, 재현율은 실제 불량을 찾은 정도를 봅니다.<br>F1은 정밀도와 재현율을 함께 요약하지만 오류 종류를 없애지는 않습니다. |
 
-
 <a id="semantic-models-level-4"></a>
 
 ### LEVEL 4 · 입력 크기와 학습 설정의 의미
 
-**CNN의 지역적 무늬 처리, ViT 사전 학습 표현, YOLO 분류 경로의 차이를 해상도·학습 정책과 분리해 봅니다.**
+CNN의 지역적 무늬 처리, ViT 사전 학습 표현, YOLO 분류 경로의 차이를 해상도·학습 정책과 분리해 봅니다.
 
 입력 크기 통제 없이 관측 차이를 아키텍처 하나의 인과 효과로 해석할 수 없습니다.
 
@@ -603,7 +575,6 @@ ViT 사전 학습 식별자와 CNN 3 블록도 함께 남깁니다. 최대 한�
 | <a id="layout18-table-29-row-2"></a> 최대 3,000epoch·patience100 | epoch 는 학습 자료를 반복해 보는 단위입니다. 3,000은 최대 반복 한도이고 patience100은 개선을 기다린 뒤 일찍 멈추는 설정입니다.<br>실제 3,000회를 모두 완료했다는 뜻은 아닙니다. |
 | <a id="layout18-table-29-row-3"></a> ViT 224×224·google/vit-base-patch16-224-in21k | 사전 학습된 Vision Transformer를 분류에 이용합니다.<br>YOLO 입력 64와 같게 줄인 사진의 비교가 아닙니다. |
 | <a id="layout18-table-29-row-4"></a> 자체 CNN 224×224·합성곱/풀링 3 블록·완전연결층 | 합성곱이 무늬를 찾고 풀링이 공간 정보를 줄인 뒤 완전 연결층이 분류합니다.<br>원고의 구성 설명이며 실행 패키지가 제공됐다는 뜻은 아닙니다. |
-
 
 <a id="semantic-cost-level-4"></a>
 
@@ -620,12 +591,11 @@ ViT 사전 학습 식별자와 CNN 3 블록도 함께 남깁니다. 최대 한�
 | <a id="layout18-table-30-row-3"></a> 같은 보고의 CNN | F1 0.943·22ms·약 4MB입니다.<br>작은 저장 크기와 분류 지표를 함께 비교하되 다른 장비에서도 이 시간이 유지된다고 보장하지 않습니다. |
 | <a id="layout18-table-30-row-4"></a> 자료 범위 | 원고 PDF와 같은 판의 편집 원본은 로컬에 보존하며 공개하지 않습니다. 공개 문서는 연구 방법·보고값·한계를 설명합니다.<br>제조 원영상 전체·가중치·학습 로그·완성된 검사 실행 패키지는 제공하지 않습니다. |
 
-
 <a id="semantic-conflicts-level-4"></a>
 
 ### LEVEL 4 · 원고 내부 차이와 재실행의 경계
 
-**최대 epoch만으로 종료 상태를 결정할 수 없으며 ViT 정책의 불일치는 비교 조건의 불확실성입니다.**
+최대 epoch만으로 종료 상태를 결정할 수 없으며 ViT 정책의 불일치는 비교 조건의 불확실성입니다.
 
 현장 확장 시 전처리·학습·시간 측정·외부 평가를 각각 설계해야하나 현재 자료가 그 구현을 제공하는 것은 아닙니다.
 
@@ -635,7 +605,6 @@ ViT 사전 학습 식별자와 CNN 3 블록도 함께 남깁니다. 최대 한�
 | <a id="layout18-table-31-row-2"></a> ViT 조기종료·시간 | 조기종료를 적용했다는 문장과 제거했다는 구현 설명이 함께 있습니다.<br>시간 그래프와 표에도 차이가 있어 인용 위치를 함께 확인합니다. |
 | <a id="layout18-table-31-row-3"></a> 원고 코드 조각 | 데이터 폴더 삭제·재생성을 설명하는 부분이 있습니다.<br>원본 자료가 있는 경로에서 그대로 실행하지 말고 코드의 경로와 실제 제공 범위를 먼저 확인해야 합니다. |
 | <a id="layout18-table-31-row-4"></a> 후속 과제 | 다른 공정·조명·배경, 다중 결함 분류, 생산라인 연동, 경량화·양자화는 추가 검증 대상입니다.<br>원고의 80:20 내부 검증으로 완료 처리하지 않습니다. |
-
 
 <!-- semantic-revision17:level-4:end -->
 
@@ -653,7 +622,6 @@ ViT 사전 학습 식별자와 CNN 3 블록도 함께 남깁니다. 최대 한�
 | <a id="layout18-table-32-row-2"></a> YOLOv8 분류 | 원고의 학습 호출은 imgsz64·batch32·최대 3000epoch·patience100을 사용합니다. |
 | <a id="layout18-table-32-row-3"></a> ViT와 CNN 비교 | 사전 학습 ViT와 합성곱·풀링·완전 연결층 CNN을 분류 지표로 비교합니다. |
 | <a id="layout18-table-32-row-4"></a> 성능과 비용 해석 | 정확도·정밀도·재현율·F1과 처리 시간·모델 크기를 함께 제시합니다. |
-
 
 모델 아키텍처의 표현력뿐 아니라 입력 전처리와 학습 정책이 결과에 영향을 줄 수 있습니다. YOLO와 ViT/CNN의 입력 크기가 다르므로, 이 비교를 동일 계산 조건의 구조 비교로 단순화하지 않습니다.
 
@@ -735,15 +703,12 @@ YOLO 설정에는 최대 학습 횟수와 조기 종료 대기 조건이 함께 
 
 [표·코드·실행 설정·파일 전체 비교를 포함한 공통 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</strong></summary>
 
 <a id="reading-level-5"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 5 - Expert
 
@@ -763,12 +728,11 @@ YOLO 설정에는 최대 학습 횟수와 조기 종료 대기 조건이 함께 
 | <a id="layout18-table-37-row-2"></a> YOLOv8·ViT·자체 CNN | 세 모델 모두 사진 전체를 정상/불량으로 분류합니다.<br>볼 위치를 찾는 탐지 결과와 구분합니다.<br>금속 표면 흠집·오염의 예시가 모든 결함 종류를 포괄하지는 않습니다. |
 | <a id="layout18-table-37-row-3"></a> 정확도·정밀도·재현율·F1 | 정확도는 전체 판정, 정밀 도는 불량으로 지목한 것의 적중, 재현율은 실제 불량을 찾은 정도를 봅니다.<br>F1은 정밀도와 재현율을 함께 요약하지만 오류 종류를 없애지는 않습니다. |
 
-
 <a id="semantic-models-level-5"></a>
 
 ### LEVEL 5 · 입력 크기와 학습 설정의 의미
 
-**재현 명세에는 원고의 모델 식별자·전처리 크기·batch·최대 epoch·patience를 각각 보존해야 합니다.**
+재현 명세에는 원고의 모델 식별자·전처리 크기·batch·최대 epoch·patience를 각각 보존해야 합니다.
 
 ViT 조기 종료 서술의 상충은 아래 결과 절의 불확실성과 함께 남기며, 공개되지 않은 가중치나 학습 로그를 추정해 채우지 않습니다.
 
@@ -779,12 +743,11 @@ ViT 조기 종료 서술의 상충은 아래 결과 절의 불확실성과 함�
 | <a id="layout18-table-38-row-3"></a> ViT 224×224·google/vit-base-patch16-224-in21k | 사전 학습된 Vision Transformer를 분류에 이용합니다.<br>YOLO 입력 64와 같게 줄인 사진의 비교가 아닙니다. |
 | <a id="layout18-table-38-row-4"></a> 자체 CNN 224×224·합성곱/풀링 3 블록·완전연결층 | 합성곱이 무늬를 찾고 풀링이 공간 정보를 줄인 뒤 완전 연결층이 분류합니다.<br>원고의 구성 설명이며 실행 패키지가 제공됐다는 뜻은 아닙니다. |
 
-
 <a id="semantic-cost-level-5"></a>
 
 ### LEVEL 5 · F1·속도·용량을 함께 읽기
 
-**비교표의 측정 단위와 원고 위치를 고정하고 수치 간 우열을 조건부로 서술합니다.**
+비교표의 측정 단위와 원고 위치를 고정하고 수치 간 우열을 조건부로 서술합니다.
 
 원자료·로그 부재로 분산·장비별 재현성이 독립 확인되지 않았으며, F1을 백분율 정확도로 다시 명명하지 않습니다.
 
@@ -795,12 +758,11 @@ ViT 조기 종료 서술의 상충은 아래 결과 절의 불확실성과 함�
 | <a id="layout18-table-39-row-3"></a> 같은 보고의 CNN | F1 0.943·22ms·약 4MB입니다.<br>작은 저장 크기와 분류 지표를 함께 비교하되 다른 장비에서도 이 시간이 유지된다고 보장하지 않습니다. |
 | <a id="layout18-table-39-row-4"></a> 자료 범위 | 원고 PDF와 같은 판의 편집 원본은 로컬에 보존하며 공개하지 않습니다. 공개 문서는 연구 방법·보고값·한계를 설명합니다.<br>제조 원영상 전체·가중치·학습 로그·완성된 검사 실행 패키지는 제공하지 않습니다. |
 
-
 <a id="semantic-conflicts-level-5"></a>
 
 ### LEVEL 5 · 원고 내부 차이와 재실행의 경계
 
-**표 F1 0.972와 문단 0.977, ViT early stopping 적용/제거, 시간 도표/표의 차이를 원문 위치 단위로 보존합니다.**
+표 F1 0.972와 문단 0.977, ViT early stopping 적용/제거, 시간 도표/표의 차이를 원문 위치 단위로 보존합니다.
 
 독립 외부 평가·양자화·생산 라인 지연에 대한 미측정 주장을 만들지 않고, 단일 최종 원고의 검토 범위를 유지합니다.
 
@@ -810,7 +772,6 @@ ViT 조기 종료 서술의 상충은 아래 결과 절의 불확실성과 함�
 | <a id="layout18-table-40-row-2"></a> ViT 조기종료·시간 | 조기종료를 적용했다는 문장과 제거했다는 구현 설명이 함께 있습니다.<br>시간 그래프와 표에도 차이가 있어 인용 위치를 함께 확인합니다. |
 | <a id="layout18-table-40-row-3"></a> 원고 코드 조각 | 데이터 폴더 삭제·재생성을 설명하는 부분이 있습니다.<br>원본 자료가 있는 경로에서 그대로 실행하지 말고 코드의 경로와 실제 제공 범위를 먼저 확인해야 합니다. |
 | <a id="layout18-table-40-row-4"></a> 후속 과제 | 다른 공정·조명·배경, 다중 결함 분류, 생산라인 연동, 경량화·양자화는 추가 검증 대상입니다.<br>원고의 80:20 내부 검증으로 완료 처리하지 않습니다. |
-
 
 <!-- semantic-revision17:level-5:end -->
 
@@ -829,8 +790,6 @@ ViT 조기 종료 서술의 상충은 아래 결과 절의 불확실성과 함�
 
 <a id="-이-단계에서-하는-일"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 연구 목적
 
 **각 모델의 입력 전처리, 학습 설정과 분류 지표를 함께 읽는 것이 핵심입니다.**
@@ -841,8 +800,6 @@ ViT 조기 종료 서술의 상충은 아래 결과 절의 불확실성과 함�
 
 <a id="-주요-기능과-처리-방식"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 방법과 구현
 
 | 구성 | 실제 역할 |
@@ -852,12 +809,9 @@ ViT 조기 종료 서술의 상충은 아래 결과 절의 불확실성과 함�
 | <a id="layout18-table-41-row-3"></a> ViT와 CNN 비교 | 사전 학습 ViT와 합성곱·풀링·완전 연결층 CNN을 분류 지표로 비교합니다. |
 | <a id="layout18-table-41-row-4"></a> 성능과 비용 해석 | 정확도·정밀도·재현율·F1과 처리 시간·모델 크기를 함께 제시합니다. |
 
-
 <a name="flow"></a>
 
 <a id="-입력--처리--출력"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 입력·처리·출력
 
@@ -871,8 +825,6 @@ ViT 조기 종료 서술의 상충은 아래 결과 절의 불확실성과 함�
 
 <a id="-파일과-핵심-처리"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 파일별 역할
 
 | 파일 | 이용 방법 |
@@ -883,8 +835,6 @@ ViT 조기 종료 서술의 상충은 아래 결과 절의 불확실성과 함�
 <a name="setup"></a>
 
 <a id="️-환경과-설정"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 실행 환경과 설정
 
@@ -900,8 +850,6 @@ ViT 조기 종료 서술의 상충은 아래 결과 절의 불확실성과 함�
 
 <a id="-읽고-활용하는-순서"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 원고 읽기
 
 1.
@@ -914,8 +862,6 @@ ViT 조기 종료 서술의 상충은 아래 결과 절의 불확실성과 함�
 <a name="results"></a>
 
 <a id="-결과를-읽는-방법"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 결과와 해석
 
@@ -935,8 +881,6 @@ ViT 조기 종료 서술의 상충은 아래 결과 절의 불확실성과 함�
 
 <a id="️-알려진-제약과-확인-지점"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 제약과 확인 사항
 
 | 상황 | 확인할 내용 |
@@ -949,8 +893,6 @@ ViT 조기 종료 서술의 상충은 아래 결과 절의 불확실성과 함�
 <a name="changes"></a>
 
 <a id="-이전-단계와의-변화"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 직전 단계와 비교
 
@@ -965,4 +907,3 @@ ViT 조기 종료 서술의 상충은 아래 결과 절의 불확실성과 함�
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [자료 폴더](../../%EB%85%BC%EB%AC%B8)
 
 </details>
-

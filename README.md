@@ -1,11 +1,10 @@
 <!-- ky-reader:start -->
-<p align="center"><img src="assets/ky/mark.svg" alt="" width="54"/></p>
 <a name="camera-module-anomaly-project"></a>
-<h1 align="center" id="project-title">Camera Module Anomaly Project</h1>
-<p align="center">세 모델의 정상·불량 분류 성능과 처리 시간을 비교합니다.</p>
-<p align="center"><a href="README.md">한국어</a> &nbsp; · &nbsp; <a href="en/README.md">English</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Camera-Module-Anomaly-Project"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="assets/ky/rule.svg" alt="" width="560"/></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/ky/mark-static.svg"><img src="assets/ky/mark.svg" width="34" alt="" /></picture></p>
+<h1 id="project-title">Camera Module Anomaly Project</h1>
+<p>세 모델의 정상·불량 분류 성능과 처리 시간을 비교합니다.</p>
+<p><a href="README.md">한국어</a> &nbsp;·&nbsp; <a href="en/README.md">English</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Camera-Module-Anomaly-Project">웹에서 보기 ↗</a></p>
+<p><a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md">LEVEL 1 · Beginner</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md">LEVEL 2 · Explorer</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md">LEVEL 3 · Practitioner</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md">LEVEL 4 · Advanced</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md">LEVEL 5 · Expert</a></p>
 <!-- ky-reader:end -->
 
 <a name="카메라-모듈-정상불량-영상-분류"></a>
@@ -13,9 +12,6 @@
 <a name="performance-comparison-of-image-based-deep-learning-models-for-anomaly-detection-in-camera-modules-of-smart-device"></a>
 
 <a id="-camera-module-anomaly-project"></a>
-
-
-
 
 YOLO·ViT·CNN으로 카메라 모듈의 정상·불량 분류 성능과 처리 시간을 비교한 연구입니다.
 
@@ -48,8 +44,6 @@ Performance Comparison of Image-Based Deep Learning Models for Anomaly Detection
 
 <a id="-연구-핵심"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 연구 요약
 
 정상·불량 카메라 모듈 영상에 대한 YOLOv8·ViT·CNN 분류 비교 원고입니다.
@@ -63,14 +57,11 @@ Performance Comparison of Image-Based Deep Learning Models for Anomaly Detection
 
 <a name="preview"></a>
 
-
 [작성·게재 상태](docs/%EB%85%BC%EB%AC%B8%EC%83%81%ED%83%9C.md)
 
 <a name="input-processing-output"></a>
 
 <a id="-입력처리출력"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 입력·처리·출력
 
@@ -85,8 +76,6 @@ Performance Comparison of Image-Based Deep Learning Models for Anomaly Detection
 
 <a id="-논문과-최신-자료"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 논문과 최신 자료
 
 | 자료 | 원문 파일 |
@@ -97,18 +86,13 @@ Performance Comparison of Image-Based Deep Learning Models for Anomaly Detection
 
 <a id="️-차수별-프로젝트-안내"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 전체 차수
 
 | 차수·단계 | 주요 내용 | 자료 · 직전 비교 |
 | :---: | :--- | :---: |
 | <a id="layout18-table-4-row-1"></a> [최종 원고](docs/versions/final-paper.md) | 스마트 장치의 카메라 모듈 영상을 정상·불량으로 분류할 때 YOLOv8·Vision Transformer·자체 CNN의 성능과 처리 비용을 비교한 7 쪽 연구 원고입니다. | [폴더](%EB%85%BC%EB%AC%B8)<br>[전체 비교](docs/VERSIONS.md) |
 
-
 <a id="-프로젝트-소개"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 연구 방법
 
@@ -137,8 +121,6 @@ E --> F
 <a name="structure"></a>
 <a id="-저장소-구성"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 저장소 구성
 
 ```text
@@ -153,8 +135,6 @@ E --> F
 
 <a id="-원고의-모델-구성"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 원고의 모델 구성
 
 YOLOv8은 입력 크기 64, 배치 32, 최대 3,000에폭을 설명합니다. ViT에는 `google/vit-base-patch16-224-in21k`를, 커스텀 CNN에는 세 개의 합성곱·풀링 블록과 완전연결층을 사용했다고 기술합니다.
@@ -163,8 +143,6 @@ ViT/CNN 입력 전처리 설명은 224×224입니다. 같은 입력 크기의 �
 
 <a name="quick-start"></a>
 <a id="-원고-읽기"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 원고 읽기
 
@@ -178,8 +156,6 @@ ViT/CNN 입력 전처리 설명은 224×224입니다. 같은 입력 크기의 �
 
 <a name="data"></a>
 <a id="-자료-구성과-결과-해석"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 자료 구성과 결과 해석
 
@@ -205,8 +181,6 @@ ViT/CNN 입력 전처리 설명은 224×224입니다. 같은 입력 크기의 �
 
 <a id="-문제-해결"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 문제 해결
 
 | 상황 | 확인할 내용 |
@@ -215,10 +189,7 @@ ViT/CNN 입력 전처리 설명은 224×224입니다. 같은 입력 크기의 �
 | <a id="layout18-table-6-row-2"></a> 분류 코드를 실행하고 싶습니다. | 원고의 구현 설명과 실행 가능한 코드 패키지는 구분합니다.<br>설치·실행 명령을 보장하지 않습니다. |
 | <a id="layout18-table-6-row-3"></a> 독립 테스트 결과인가요? | 원고는 80:20 학습·검증 분할을 설명합니다.<br>별도 외부 테스트나 생산라인 검증 완료로 확대하지 않습니다. |
 
-
 <a id="️-자료-폴더와-차수별-변화"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 자료 폴더와 차수별 변화
 
@@ -227,8 +198,6 @@ ViT/CNN 입력 전처리 설명은 224×224입니다. 같은 입력 크기의 �
 | **최종 원고** | [자료 폴더](%EB%85%BC%EB%AC%B8) | [내용](docs/versions/final-paper.md)<br>[비교·구성](docs/VERSIONS.md) |
 
 <a id="-현재-첨부-문서"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 최신 문서와 변경 이력
 
@@ -245,8 +214,6 @@ ViT/CNN 입력 전처리 설명은 224×224입니다. 같은 입력 크기의 �
 <a name="research-details"></a>
 
 <a id="-연구구현의-세부-흐름"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 차수별 방법과 조건
 
@@ -267,7 +234,6 @@ ViT/CNN 입력 전처리 설명은 224×224입니다. 같은 입력 크기의 �
 | <a id="layout18-table-9-row-2"></a> YOLOv8 분류 | 원고의 학습 호출은 imgsz64·batch32·최대 3000epoch·patience100을 사용합니다. |
 | <a id="layout18-table-9-row-3"></a> ViT와 CNN 비교 | 사전 학습 ViT와 합성곱·풀링·완전 연결층 CNN을 분류 지표로 비교합니다. |
 | <a id="layout18-table-9-row-4"></a> 성능과 비용 해석 | 정확도·정밀도·재현율·F1과 처리 시간·모델 크기를 함께 제시합니다. |
-
 
 | 입력·실행 조건 | 내용 |
 | :---: | :--- |

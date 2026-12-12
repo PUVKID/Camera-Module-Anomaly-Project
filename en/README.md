@@ -1,11 +1,10 @@
 <!-- ky-reader:start -->
-<p align="center"><img src="../assets/ky/mark.svg" alt="" width="54"/></p>
 <a name="camera-module-anomaly-project"></a>
-<h1 align="center" id="project-title">Camera Module Anomaly Project</h1>
-<p align="center">Compare accuracy and processing time across three camera inspection models.</p>
-<p align="center"><a href="../README.md">한국어</a> &nbsp; · &nbsp; <a href="README.md">English</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Camera-Module-Anomaly-Project"><strong>Open explorer ↗</strong></a></p>
-<p align="center"><a href="docs/levels/level1.md"><img src="../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="docs/levels/level2.md"><img src="../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="docs/levels/level3.md"><img src="../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="docs/levels/level4.md"><img src="../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="docs/levels/level5.md"><img src="../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/ky/mark-static.svg"><img src="../assets/ky/mark.svg" width="34" alt="" /></picture></p>
+<h1 id="project-title">Camera Module Anomaly Project</h1>
+<p>Compare accuracy and processing time across three camera inspection models.</p>
+<p><a href="../README.md">한국어</a> &nbsp;·&nbsp; <a href="README.md">English</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Camera-Module-Anomaly-Project">Open explorer ↗</a></p>
+<p><a href="docs/levels/level1.md">LEVEL 1 · Beginner</a> &nbsp;·&nbsp; <a href="docs/levels/level2.md">LEVEL 2 · Explorer</a> &nbsp;·&nbsp; <a href="docs/levels/level3.md">LEVEL 3 · Practitioner</a> &nbsp;·&nbsp; <a href="docs/levels/level4.md">LEVEL 4 · Advanced</a> &nbsp;·&nbsp; <a href="docs/levels/level5.md">LEVEL 5 · Expert</a></p>
 <!-- ky-reader:end -->
 
 <a name="카메라-모듈-정상불량-영상-분류"></a>
@@ -13,9 +12,6 @@
 <a name="performance-comparison-of-image-based-deep-learning-models-for-anomaly-detection-in-camera-modules-of-smart-device"></a>
 
 <a id="-camera-module-anomaly-project"></a>
-
-
-
 
 This study compares normal/defective camera-module image classification and processing time using YOLO, ViT, and CNN.
 
@@ -48,8 +44,6 @@ Performance Comparison of Image-Based Deep Learning Models for Anomaly Detection
 
 <a id="-연구-핵심"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Research overview
 
 The manuscript compares YOLOv8, ViT, and CNN classification of normal and defective camera-module images.
@@ -65,14 +59,11 @@ The evaluation concerns the individual model-classification experiments; externa
 
 <a name="preview"></a>
 
-
 [Writing and publication status (Korean source)](../docs/%EB%85%BC%EB%AC%B8%EC%83%81%ED%83%9C.md)
 
 <a name="input-processing-output"></a>
 
 <a id="-입력처리출력"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Input, processing, and output
 
@@ -87,8 +78,6 @@ The evaluation concerns the individual model-classification experiments; externa
 
 <a id="-논문과-최신-자료"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Paper and current materials
 
 | Material | Original source |
@@ -99,18 +88,13 @@ The evaluation concerns the individual model-classification experiments; externa
 
 <a id="️-차수별-프로젝트-안내"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## All revisions
 
 | Revision or stage | Main content | Materials and comparison with the previous version |
 | :--- | :--- | :--- |
 | <a id="layout18-table-4-row-1"></a> [Final manuscript (Korean source)](../docs/versions/final-paper.md) | A 7-page research manuscript comparing the performance and processing cost of YOLOv8, Vision Transformer, and a custom CNN when classifying smart-device camera-module images as normal or defective. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison (Korean source)](../docs/VERSIONS.md) |
 
-
 <a id="-프로젝트-소개"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Research method
 
@@ -139,8 +123,6 @@ E --> F
 <a name="structure"></a>
 <a id="-저장소-구성"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Repository structure
 
 ```text
@@ -155,8 +137,6 @@ E --> F
 
 <a id="-원고의-모델-구성"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Model configurations in the manuscript
 
 The YOLOv8 description uses input size 64, batch 32, and up to 3,000 epochs. ViT uses `google/vit-base-patch16-224-in21k`; the custom CNN is described as three convolution/pooling blocks followed by fully connected layers.
@@ -165,8 +145,6 @@ The preprocessing description for ViT/CNN is 224×224. These should not be prese
 
 <a name="quick-start"></a>
 <a id="-원고-읽기"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Reading the research description
 
@@ -183,11 +161,9 @@ The unpublished manuscript body and editable originals are retained locally and 
 <a name="data"></a>
 <a id="-자료-구성과-결과-해석"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Materials and interpretation
 
-**The component examples and research figures in the manuscript are preserved.**
+The component examples and research figures in the manuscript are preserved.
 
 The complete manufacturing-image dataset, model weights, and training logs are not provided.
 
@@ -199,7 +175,7 @@ The manuscript includes instructions that delete and recreate data folders. Do n
 
 ### Reported results and limitations
 
-**The table on page 5 and the conclusion on page 6 report YOLOv8 F1 0.972·12ms, ViT 0.958·28ms, and CNN 0.943·22ms.**
+The table on page 5 and the conclusion on page 6 report YOLOv8 F1 0.972·12ms, ViT 0.958·28ms, and CNN 0.943·22ms.
 
 Page 6 gives approximate model sizes of 15MB, 380MB, and 4MB, respectively.
 
@@ -217,8 +193,6 @@ Multiclass defect classification, other lighting/backgrounds, production-line in
 
 <a id="-문제-해결"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Questions and checks
 
 | Situation | What to check |
@@ -227,10 +201,7 @@ Multiclass defect classification, other lighting/backgrounds, production-line in
 | <a id="layout18-table-6-row-2"></a> You want to run the classifier. | A manuscript's implementation description and an executable code package are different materials.<br>Installation or execution commands are not guaranteed. |
 | <a id="layout18-table-6-row-3"></a> Are these independent test results? | The manuscript describes an 80:20 training/validation split.<br>It does not establish separate external testing or production-line validation. |
 
-
 <a id="️-자료-폴더와-차수별-변화"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Material folders and revision changes
 
@@ -240,11 +211,9 @@ Multiclass defect classification, other lighting/backgrounds, production-line in
 
 <a id="-현재-첨부-문서"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Current documents and change history
 
-**This compares the current public guide with the previous public version.**
+This compares the current public guide with the previous public version.
 
 The all-revisions table covers changes between manuscript stages; the unpublished manuscript body and editable originals remain local.
 
@@ -257,8 +226,6 @@ The all-revisions table covers changes between manuscript stages; the unpublishe
 <a name="research-details"></a>
 
 <a id="-연구구현의-세부-흐름"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Methods and conditions by revision
 
@@ -279,7 +246,6 @@ A 7-page research manuscript comparing the performance and processing cost of YO
 | <a id="layout18-table-9-row-2"></a> YOLOv8 classification | The manuscript's training call uses imgsz64·batch32·up to 3000epoch·patience100. |
 | <a id="layout18-table-9-row-3"></a> ViT and CNN comparison | A pretrained ViT and a CNN with convolution, pooling, and fully connected layers are compared using classification metrics. |
 | <a id="layout18-table-9-row-4"></a> Performance and cost | Accuracy, precision, recall, F1, processing time, and model size are presented together. |
-
 
 | Input or condition | Description |
 | :--- | :--- |
