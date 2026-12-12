@@ -6,6 +6,11 @@
 
 # Camera Module Anomaly · Level 2 — Explorer
 
-CNN, ViT and YOLO models process spatial detail differently. Compare them on the same normal and defective samples.
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+**CNN, ViT and YOLO models process spatial detail differently.**
+
+Compare them on the same normal and defective samples.
 
 [Full project guide](../../README.md) · [Korean level 2](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)

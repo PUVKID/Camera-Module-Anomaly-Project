@@ -6,6 +6,11 @@
 
 # Camera Module Anomaly · Level 5 — Expert
 
-Compare defect recall with false rejection of good parts. Report the operating threshold and hardware alongside latency.
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+**Compare defect recall with false rejection of good parts.**
+
+Report the operating threshold and hardware alongside latency.
 
 [Full project guide](../../README.md) · [Korean level 5](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)
