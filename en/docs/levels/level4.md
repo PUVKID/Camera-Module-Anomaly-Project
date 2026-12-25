@@ -8,6 +8,17 @@
 
 # Camera Module Anomaly · Level 4 — Advanced
 
+## Compare the design choices
+
+The manuscript contrasts a YOLOv8, a Vision Transformer (ViT) and a CNN on image-level OK/NG classification. Reported latency depends on the setup and measurement path described in the manuscript.
+
+| Check | Why it matters |
+| --- | --- |
+| False alarms and missed defects | Precision and recall describe different errors; F1 alone hides the balance. |
+| Time and model size | A small stored model and a short processing time are different properties. |
+| Training configuration | The ViT early-stopping descriptions disagree. Preserve that discrepancy before discussing reproducibility. |
+| Output scope | The study reports a whole-image label. It does not establish defect localization or production-line performance. |
+
 Keep preprocessing and timing boundaries consistent.
 
 Separate model inference from loading and decoding.

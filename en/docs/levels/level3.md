@@ -8,6 +8,18 @@
 
 # Camera Module Anomaly · Level 3 — Practitioner
 
+## Read the reported comparison
+
+Use the same table or manuscript location across the three models. The page 5 table and page 6 conclusion report the following internal comparison.
+
+| Model | F1 | Reported processing time | Approximate model size |
+| --- | ---: | ---: | ---: |
+| YOLOv8 | 0.972 | 12 ms | 15 MB |
+| ViT | 0.958 | 28 ms | 380 MB |
+| CNN | 0.943 | 22 ms | 4 MB |
+
+Write down the table's location when quoting it: the manuscript also has different values in prose and timing plots. The public repository contains this reading record and verification notes. Original factory images, the unpublished manuscript file and an executable experiment are outside the public copy.
+
 Start with the label order, input dimensions and evaluation split.
 
 Look at a false alarm and a missed defect side by side.

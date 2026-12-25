@@ -8,6 +8,12 @@
 
 # Camera Module Anomaly · Level 5 — Expert
 
+## Keep manuscript discrepancies visible
+
+On page 5 the YOLOv8 F1 is 0.977 in prose and 0.972 in the table. Timing plots also differ from the table in places. The ViT description says early stopping was applied, while the implementation account says it was removed.
+
+When comparing outcomes, state the manuscript location, metric, reported setup and validation split. Record disagreements alongside the quoted values. The public validation record does not document an external test or a production-line evaluation. It lists the manuscript as written and publication pending.
+
 Compare defect recall with false rejection of good parts.
 
 Report the operating threshold and hardware alongside latency.

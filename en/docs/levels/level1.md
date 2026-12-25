@@ -8,6 +8,18 @@
 
 # Camera Module Anomaly · Level 1 — Beginner
 
+## Understand the decision
+
+A camera-module photograph receives one image-level label: OK for normal or NG for defective. The manuscript compares three approaches: YOLOv8, a Vision Transformer (ViT) and a convolutional neural network (CNN).
+
+| Measure | Question it answers |
+| --- | --- |
+| F1 | How the model balances precision and recall for classification. |
+| Processing time | How long one image takes under the reported setup. |
+| Model size | How large the stored model is. |
+
+A label applies to the whole photograph. The public record explains the manuscript and its results; it does not provide a working factory inspection tool.
+
 The image receives one decision for the whole module, either normal or defective.
 
 <div align="center">

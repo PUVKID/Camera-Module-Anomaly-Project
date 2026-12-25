@@ -8,6 +8,18 @@
 
 # Camera Module Anomaly · Level 2 — Explorer
 
+## Follow an image through validation
+
+The manuscript describes approximately 2,000 images and an 80:20 split for training and validation. It compares how YOLOv8, ViT and a CNN classify the same normal/defective image task.
+
+| Stage | What it establishes |
+| --- | --- |
+| Training split | The images used to fit the model in the reported setup. |
+| Validation split | The held-out internal comparison described in the manuscript. |
+| Results | F1, processing time and model size answer different questions. |
+
+The internal results do not describe an external dataset or an evaluation on a production line. Use the manuscript-location notes when comparing values reported in a table, plot, or paragraph.
+
 CNN, ViT and YOLO models process spatial detail differently.
 
 Compare them on the same normal and defective samples.
