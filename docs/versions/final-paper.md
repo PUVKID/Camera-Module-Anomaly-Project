@@ -24,6 +24,8 @@
 
 ## LEVEL 1 - Beginner
 
+[English · same level](../../en/docs/revisions/final-paper.md#user-content-reading-level-1)
+
 <!-- semantic-revision17:level-1:start -->
 
 <a id="semantic-classification-level-1"></a>
@@ -192,6 +194,8 @@ F1은 잘 맞춘 정도를 한 숫자로 살피는 지표이며 1에 가까울�
 <a id="reading-level-2"></a>
 
 ## LEVEL 2 - Explorer
+
+[English · same level](../../en/docs/revisions/final-paper.md#user-content-reading-level-2)
 
 <!-- semantic-revision17:level-2:start -->
 
@@ -366,6 +370,8 @@ YOLOv8 분류 모델, 사전 학습 ViT, 직접 구성한 CNN을 같은 정상·
 
 ## LEVEL 3 - Practitioner
 
+[English · same level](../../en/docs/revisions/final-paper.md#user-content-reading-level-3)
+
 <!-- semantic-revision17:level-3:start -->
 
 <a id="semantic-classification-level-3"></a>
@@ -536,6 +542,8 @@ ViT 사전 학습 식별자와 CNN 3 블록도 함께 남깁니다. 최대 한�
 <a id="reading-level-4"></a>
 
 ## LEVEL 4 - Advanced
+
+[English · same level](../../en/docs/revisions/final-paper.md#user-content-reading-level-4)
 
 <!-- semantic-revision17:level-4:start -->
 
@@ -711,6 +719,8 @@ YOLO 설정에는 최대 학습 횟수와 조기 종료 대기 조건이 함께 
 <a id="reading-level-5"></a>
 
 ## LEVEL 5 - Expert
+
+[English · same level](../../en/docs/revisions/final-paper.md#user-content-reading-level-5)
 
 <!-- semantic-revision17:level-5:start -->
 

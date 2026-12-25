@@ -94,7 +94,7 @@ The evaluation concerns the individual model-classification experiments; externa
 | :--- | :--- |
 | Final manuscript · Camera-module classification | [Writing and publication status (Korean source)](../docs/%EB%85%BC%EB%AC%B8%EC%83%81%ED%83%9C.md) |
 
-[Material descriptions (Korean source)](../docs/PAPERS.md) · [Code revisions and change history (Korean source)](../docs/REVISION_INDEX.md)
+[Material descriptions (Korean source)](../docs/PAPERS.md) · [Manuscript stages and change history (Korean)](../docs/REVISION_INDEX.md)
 
 <a id="️-차수별-프로젝트-안내"></a>
 
@@ -217,7 +217,7 @@ Multiclass defect classification, other lighting/backgrounds, production-line in
 
 | Material | Folder | Description and comparison or structure |
 | :--- | :--- | :--- |
-| **Final manuscript** | [Material folder](../%EB%85%BC%EB%AC%B8) | [Content (Korean source)](../docs/versions/final-paper.md)<br>[Comparison and structure (Korean source)](../docs/VERSIONS.md) |
+| **Final manuscript** | [Material folder](../%EB%85%BC%EB%AC%B8) | [English reading guide](docs/revisions/final-paper.md) · [Korean source](../docs/versions/final-paper.md)<br>[Comparison and structure (Korean source)](../docs/VERSIONS.md) |
 
 <a id="-현재-첨부-문서"></a>
 

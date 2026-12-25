@@ -15,3 +15,7 @@ The image receives one decision for the whole module, either normal or defective
 [Full project guide](../../README.md) · [Korean level 1](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)
 
 </div>
+
+## Manuscript materials at this level
+
+- [Final manuscript · OK/NG image classification](../revisions/final-paper.md#user-content-reading-level-1)

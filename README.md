@@ -205,7 +205,7 @@ ViT/CNN 입력 전처리 설명은 224×224입니다. 같은 입력 크기의 �
 
 | 자료 | 자료 폴더 | 설명 · 비교·구성 |
 | :---: | :---: | :---: |
-| **최종 원고** | [자료 폴더](%EB%85%BC%EB%AC%B8) | [내용](docs/versions/final-paper.md)<br>[비교·구성](docs/VERSIONS.md) |
+| **최종 원고** | [자료 폴더](%EB%85%BC%EB%AC%B8) | [한글 상세](docs/versions/final-paper.md) · [English](en/docs/revisions/final-paper.md)<br>[비교·구성](docs/VERSIONS.md) |
 
 <a id="-현재-첨부-문서"></a>
 

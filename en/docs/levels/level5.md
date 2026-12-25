@@ -13,3 +13,7 @@ Compare defect recall with false rejection of good parts.
 Report the operating threshold and hardware alongside latency.
 
 [Full project guide](../../README.md) · [Korean level 5](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)
+
+## Manuscript materials at this level
+
+- [Final manuscript · OK/NG image classification](../revisions/final-paper.md#user-content-reading-level-5)
