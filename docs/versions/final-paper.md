@@ -1,6 +1,6 @@
 <!-- ky-reader:start -->
 <p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="final-paper.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Camera-Module-Anomaly-Project&amp;view=doc&amp;file=docs%2Fversions%2Ffinal-paper.md">웹에서 보기 ↗</a></p>
-<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
+<p><a href="#user-content-reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#user-content-reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#user-content-reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#user-content-reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#user-content-reading-level-5">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 <a id="-최종-원고--카메라-모듈-정상불량-분류"></a>
@@ -20,7 +20,7 @@
 <details open>
 <summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
 
-<a id="reading-level-1"></a>
+<div id="reading-level-1"></div>
 
 ## LEVEL 1 - Beginner
 
@@ -191,7 +191,7 @@ F1은 잘 맞춘 정도를 한 숫자로 살피는 지표이며 1에 가까울�
 <details>
 <summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
-<a id="reading-level-2"></a>
+<div id="reading-level-2"></div>
 
 ## LEVEL 2 - Explorer
 
@@ -366,7 +366,7 @@ YOLOv8 분류 모델, 사전 학습 ViT, 직접 구성한 CNN을 같은 정상·
 <details>
 <summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
-<a id="reading-level-3"></a>
+<div id="reading-level-3"></div>
 
 ## LEVEL 3 - Practitioner
 
@@ -539,7 +539,7 @@ ViT 사전 학습 식별자와 CNN 3 블록도 함께 남깁니다. 최대 한�
 <details>
 <summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
-<a id="reading-level-4"></a>
+<div id="reading-level-4"></div>
 
 ## LEVEL 4 - Advanced
 
@@ -716,7 +716,7 @@ YOLO 설정에는 최대 학습 횟수와 조기 종료 대기 조건이 함께 
 <details>
 <summary><strong>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</strong></summary>
 
-<a id="reading-level-5"></a>
+<div id="reading-level-5"></div>
 
 ## LEVEL 5 - Expert
 
