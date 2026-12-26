@@ -71,7 +71,7 @@ The evaluation concerns the individual model-classification experiments; externa
 
 [Writing and publication status (Korean source)](../docs/%EB%85%BC%EB%AC%B8%EC%83%81%ED%83%9C.md)
 
-<a name="input-processing-output"></a>
+<div id="input-processing-output"></div>
 
 <a id="-입력처리출력"></a>
 
@@ -130,7 +130,7 @@ D --> F
 E --> F
 ```
 
-<a name="structure"></a>
+<div id="structure"></div>
 <a id="-저장소-구성"></a>
 
 ## Repository structure
@@ -153,7 +153,7 @@ The YOLOv8 description uses input size 64, batch 32, and up to 3,000 epochs. ViT
 
 The preprocessing description for ViT/CNN is 224×224. These should not be presented as a comparison using the same input size.
 
-<a name="quick-start"></a>
+<div id="quick-start"></div>
 <a id="-원고-읽기"></a>
 
 ## Reading the research description
@@ -168,7 +168,7 @@ The public description covers the study comparing YOLOv8, ViT, and CNN classific
 
 The unpublished manuscript body and editable originals are retained locally and are not published.
 
-<a name="data"></a>
+<div id="data"></div>
 <a id="-자료-구성과-결과-해석"></a>
 
 ## Materials and interpretation

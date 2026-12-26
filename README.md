@@ -52,7 +52,7 @@ Performance Comparison of Image-Based Deep Learning Models for Anomaly Detection
 
 </details>
 
-<a id="-연구-핵심"></a>
+<div id="-연구-핵심"></div>
 
 ## 연구 요약
 
@@ -69,9 +69,9 @@ Performance Comparison of Image-Based Deep Learning Models for Anomaly Detection
 
 [작성·게재 상태](docs/%EB%85%BC%EB%AC%B8%EC%83%81%ED%83%9C.md)
 
-<a name="input-processing-output"></a>
+<div id="input-processing-output"></div>
 
-<a id="-입력처리출력"></a>
+<div id="-입력처리출력"></div>
 
 ## 입력·처리·출력
 
@@ -84,7 +84,7 @@ Performance Comparison of Image-Based Deep Learning Models for Anomaly Detection
 
 ---
 
-<a id="-논문과-최신-자료"></a>
+<div id="-논문과-최신-자료"></div>
 
 ## 논문과 최신 자료
 
@@ -94,7 +94,7 @@ Performance Comparison of Image-Based Deep Learning Models for Anomaly Detection
 
 [자료별 설명](docs/PAPERS.md) · [코드 차수와 변경 이력](docs/REVISION_INDEX.md)
 
-<a id="️-차수별-프로젝트-안내"></a>
+<div id="️-차수별-프로젝트-안내"></div>
 
 ## 전체 차수
 
@@ -102,7 +102,7 @@ Performance Comparison of Image-Based Deep Learning Models for Anomaly Detection
 | :---: | :--- | :---: |
 | <a id="layout18-table-4-row-1"></a> [최종 원고](docs/versions/final-paper.md) | 스마트 장치의 카메라 모듈 영상을 정상·불량으로 분류할 때 YOLOv8·Vision Transformer·자체 CNN의 성능과 처리 비용을 비교한 7 쪽 연구 원고입니다. | [폴더](%EB%85%BC%EB%AC%B8)<br>[전체 비교](docs/VERSIONS.md) |
 
-<a id="-프로젝트-소개"></a>
+<div id="-프로젝트-소개"></div>
 
 ## 연구 방법
 
@@ -128,8 +128,8 @@ D --> F
 E --> F
 ```
 
-<a name="structure"></a>
-<a id="-저장소-구성"></a>
+<div id="structure"></div>
+<div id="-저장소-구성"></div>
 
 ## 저장소 구성
 
@@ -143,7 +143,7 @@ E --> F
 
 - [작성·게재 상태](docs/%EB%85%BC%EB%AC%B8%EC%83%81%ED%83%9C.md)
 
-<a id="-원고의-모델-구성"></a>
+<div id="-원고의-모델-구성"></div>
 
 ## 원고의 모델 구성
 
@@ -151,8 +151,8 @@ YOLOv8은 입력 크기 64, 배치 32, 최대 3,000에폭을 설명합니다. Vi
 
 ViT/CNN 입력 전처리 설명은 224×224입니다. 같은 입력 크기의 모델 비교라고 단정하지 않습니다.
 
-<a name="quick-start"></a>
-<a id="-원고-읽기"></a>
+<div id="quick-start"></div>
+<div id="-원고-읽기"></div>
 
 ## 원고 읽기
 
@@ -164,8 +164,8 @@ ViT/CNN 입력 전처리 설명은 224×224입니다. 같은 입력 크기의 �
 
 카메라 모듈의 정상·불량 영상에 대한 YOLOv8·ViT·CNN 분류 성능과 처리시간을 비교한 연구를 설명합니다. 미게재 원고 본문과 편집 원본은 로컬에 보존하며 공개하지 않습니다.
 
-<a name="data"></a>
-<a id="-자료-구성과-결과-해석"></a>
+<div id="data"></div>
+<div id="-자료-구성과-결과-해석"></div>
 
 ## 자료 구성과 결과 해석
 
@@ -189,7 +189,7 @@ ViT/CNN 입력 전처리 설명은 224×224입니다. 같은 입력 크기의 �
 
 자료는 단일 공정 장비의 OK/NG 영상으로 한정됩니다. 다중 결함 분류, 다른 조명·배경, 실제 생산라인 연동과 경량화·양자화는 후속 연구 방향이며 완료된 검증으로 보지 않습니다.
 
-<a id="-문제-해결"></a>
+<div id="-문제-해결"></div>
 
 ## 문제 해결
 
@@ -199,7 +199,7 @@ ViT/CNN 입력 전처리 설명은 224×224입니다. 같은 입력 크기의 �
 | <a id="layout18-table-6-row-2"></a> 분류 코드를 실행하고 싶습니다. | 원고의 구현 설명과 실행 가능한 코드 패키지는 구분합니다.<br>설치·실행 명령을 보장하지 않습니다. |
 | <a id="layout18-table-6-row-3"></a> 독립 테스트 결과인가요? | 원고는 80:20 학습·검증 분할을 설명합니다.<br>별도 외부 테스트나 생산라인 검증 완료로 확대하지 않습니다. |
 
-<a id="️-자료-폴더와-차수별-변화"></a>
+<div id="️-자료-폴더와-차수별-변화"></div>
 
 ## 자료 폴더와 차수별 변화
 
@@ -207,7 +207,7 @@ ViT/CNN 입력 전처리 설명은 224×224입니다. 같은 입력 크기의 �
 | :---: | :---: | :---: |
 | **최종 원고** | [자료 폴더](%EB%85%BC%EB%AC%B8) | [한글 상세](docs/versions/final-paper.md) · [English](en/docs/revisions/final-paper.md)<br>[비교·구성](docs/VERSIONS.md) |
 
-<a id="-현재-첨부-문서"></a>
+<div id="-현재-첨부-문서"></div>
 
 ## 최신 문서와 변경 이력
 
@@ -223,7 +223,7 @@ ViT/CNN 입력 전처리 설명은 224×224입니다. 같은 입력 크기의 �
 
 <a name="research-details"></a>
 
-<a id="-연구구현의-세부-흐름"></a>
+<div id="-연구구현의-세부-흐름"></div>
 
 ## 차수별 방법과 조건
 
