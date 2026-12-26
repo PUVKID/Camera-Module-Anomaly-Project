@@ -15,7 +15,7 @@ The manuscript contrasts a YOLOv8, a Vision Transformer (ViT) and a CNN on image
 | Check | Why it matters |
 | --- | --- |
 | False alarms and missed defects | Precision and recall describe different errors; F1 alone hides the balance. |
-| Time and model size | A small stored model and a short processing time are different properties. |
+| Time and model size | Processing time is reported by the manuscript. The public materials do not establish end-to-end time per image or throughput on a production line. Model size describes storage and does not establish memory use during inference. |
 | Training configuration | The ViT early-stopping descriptions disagree. Preserve that discrepancy before discussing reproducibility. |
 | Output scope | The study reports a whole-image label. It does not establish defect localization or production-line performance. |
 

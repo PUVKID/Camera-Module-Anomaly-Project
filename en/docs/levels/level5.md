@@ -16,7 +16,7 @@ When comparing outcomes, state the manuscript location, metric, reported setup a
 
 Compare defect recall with false rejection of good parts.
 
-Report the operating threshold and hardware alongside latency.
+For a new benchmark, report the hardware, input size, batch size, timing boundaries, and classification threshold. Processing time is reported by the manuscript. The public materials do not establish end-to-end time per image or throughput on a production line. Model size describes storage and does not establish memory use during inference.
 
 [Full project guide](../../README.md) · [Korean level 5](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)
 

@@ -18,7 +18,7 @@ Use the same table or manuscript location across the three models. The page 5 ta
 | ViT | 0.958 | 28 ms | 380 MB |
 | CNN | 0.943 | 22 ms | 4 MB |
 
-Cite the page 5 table when using 0.972 for YOLOv8 F1. The prose on the same page gives 0.977, and some processing times in the plots differ from the table. Keep each figure tied to its source location. The public repository contains this reading record and verification notes. Original factory images, the unpublished manuscript file and an executable experiment are outside the public copy.
+Cite the page 5 table when using 0.972 for YOLOv8 F1. The prose on the same page gives 0.977, and some processing times in the plots differ from the table. Keep each figure tied to its source location. In the reported table, YOLOv8 has the highest F1 and shortest processing time, and CNN has the smallest model size. The reported processing times do not establish production-line throughput. Model size also does not establish memory use during inference. The public repository contains this reading record and verification notes. Original factory images, the unpublished manuscript file and an executable experiment are outside the public copy.
 
 Start with the label order, input dimensions and evaluation split.
 

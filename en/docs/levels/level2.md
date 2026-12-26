@@ -16,7 +16,7 @@ The manuscript describes approximately 2,000 images and an 80:20 split for train
 | --- | --- |
 | Training split | The images used to fit the model in the reported setup. |
 | Validation split | The held-out internal comparison described in the manuscript. |
-| Results | F1, processing time and model size answer different questions. |
+| Results | F1 summarizes classification. The reported processing time and stored model size describe speed and storage separately. |
 
 The internal results do not describe an external dataset or an evaluation on a production line. Use the manuscript-location notes when comparing values reported in a table, plot, or paragraph.
 

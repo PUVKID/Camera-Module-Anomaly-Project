@@ -24,7 +24,7 @@ The manuscript describes approximately 2,000 images and an 80:20 training/valida
 
 ## LEVEL 3 · Practitioner
 
-Read the manuscript-location labels before using the figures. The page 5 table and page 6 conclusion report the results below. The public repository provides this reading record; the unpublished manuscript, original factory data and executable experiment are outside it.
+Read the manuscript-location labels before using the figures. The page 5 table and page 6 conclusion report the results below. The public repository provides this reading record. The unpublished manuscript, original factory data and executable experiment are kept separately. In the reported table, YOLOv8 has the highest F1 and shortest processing time, and CNN has the smallest model size. The reported processing times do not establish production-line throughput. Model size also does not establish memory use during inference.
 
 | Model | F1 | Processing time | Approximate size |
 | --- | ---: | ---: | ---: |

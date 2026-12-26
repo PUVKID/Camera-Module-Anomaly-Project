@@ -183,7 +183,7 @@ The manuscript includes instructions that delete and recreate data folders. Do n
 
 ### Reported results and limitations
 
-The table on page 5 and the conclusion on page 6 report YOLOv8 F1 0.972·12ms, ViT 0.958·28ms, and CNN 0.943·22ms.
+The table on page 5 and conclusion on page 6 report F1 and processing time of 0.972 and 12 ms for YOLOv8, 0.958 and 28 ms for ViT, and 0.943 and 22 ms for CNN. In the reported table, YOLOv8 has the highest F1 and shortest processing time, and CNN has the smallest model size. The reported processing times do not establish production-line throughput. Model size also does not establish memory use during inference.
 
 Page 6 gives approximate model sizes of 15MB, 380MB, and 4MB, respectively.
 
