@@ -38,7 +38,7 @@ Read the manuscript-location labels before using the figures. The page 5 table a
 
 ## LEVEL 4 · Advanced
 
-Precision describes how many flagged images are defective. Recall describes how many labeled defects are caught. The reported times depend on the described setup. The manuscript gives inconsistent descriptions of whether ViT early stopping was used.
+Accuracy is the share of all images classified correctly. With defects as the positive class, precision is the share of images predicted defective that are actually defective. Recall is the share of actual defects identified by the model. The reported times depend on the described setup. The manuscript gives inconsistent descriptions of whether ViT early stopping was used.
 
 [Same level in Korean](../../../docs/versions/final-paper.md#user-content-reading-level-4)
 

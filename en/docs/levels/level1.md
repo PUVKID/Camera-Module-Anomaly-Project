@@ -18,7 +18,7 @@ A camera-module photograph receives one image-level label: OK for normal or NG f
 | Processing time | How long one image takes under the reported setup. |
 | Model size | How large the stored model is. |
 
-A label applies to the whole photograph. The public record explains the manuscript and its results; it does not provide a working factory inspection tool.
+Accuracy counts correct labels across all images. Precision looks at the images flagged as defective, and recall looks at the actual defective images when defects are the positive class. A label applies to the whole photograph. The public record explains the manuscript and its results; it does not provide a working factory inspection tool.
 
 The image receives one decision for the whole module, either normal or defective.
 
