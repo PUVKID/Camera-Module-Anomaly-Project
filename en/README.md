@@ -119,7 +119,7 @@ The manuscript is marked “곽윤석 개인논문” (Kwak Yunsuk's individual 
 | **Quantitative metrics** | Accuracy, precision, recall, F1, processing time, and model size are compared. |
 | **Error cases** | Prediction examples include scratches and contamination on metal surfaces. |
 
-![Flow diagram · Camera-module OK/NG images → Training/validation split → YOLOv8 classifier → Vision Transformer → Custom CNN → Compare classification metrics, time, and size](../docs/images/portfolio-flow/9174d5034ac3ef36.png)
+![Flow diagram elements: Camera-module OK/NG images, Training/validation split, YOLOv8 classifier, Vision Transformer, Custom CNN, Compare classification metrics, time, and size](../docs/images/portfolio-flow/9174d5034ac3ef36.png)
 
 <details>
 <summary>Mermaid source</summary>

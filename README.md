@@ -117,7 +117,7 @@ Performance Comparison of Image-Based Deep Learning Models for Anomaly Detection
 | **정량 지표** | 정확도·정밀도·재현율·F1과 처리 시간·모델 크기를 비교합니다. |
 | **오류 사례** | 금속 표면의 흠집과 오염 영상에 대한 예측 사례를 설명합니다. |
 
-![흐름도 · 카메라 모듈 OK·NG 영상 → 학습·검증 분할 → YOLOv8 분류기 → Vision Transformer → Custom CNN → 분류지표·시간·크기 비교](docs/images/portfolio-flow/6df54b4b13dc4742.png)
+![흐름도 구성 요소: 카메라 모듈 OK·NG 영상, 학습·검증 분할, YOLOv8 분류기, Vision Transformer, Custom CNN, 분류지표·시간·크기 비교](docs/images/portfolio-flow/6df54b4b13dc4742.png)
 
 <details>
 <summary>Mermaid 원문</summary>
