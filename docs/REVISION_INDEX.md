@@ -2,7 +2,7 @@
 
 [프로젝트 개요](../README.md) · [포트폴리오에서 보기 ↗](https://puvkid.github.io/PUVKID/?lang=ko#project=Camera-Module-Anomaly-Project&view=doc&file=docs%2FREVISION_INDEX.md)
 
-[한국어](REVISION_INDEX.md) · [English overview](../en/README.md) · [레벨 1 · 입문](%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) · [레벨 2 · 초급](%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) · [레벨 3 · 중급](%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) · [레벨 4 · 고급](%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) · [레벨 5 · 전문가](%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)
+[한국어](REVISION_INDEX.md) · [English overview](../en/README.md) · [English revision index](../en/docs/REVISION_INDEX.md) · [레벨 1 · 입문](%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) · [레벨 2 · 초급](%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) · [레벨 3 · 중급](%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) · [레벨 4 · 고급](%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) · [레벨 5 · 전문가](%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)
 
 <!-- portfolio-doc-nav:end -->
 
@@ -31,11 +31,11 @@
 
 | 차수 | 자료 폴더 | 상세 설명 | 직전 비교 |
 | :---: | :---: | :---: | :---: |
-| **최종 원고** | [폴더](../%EB%85%BC%EB%AC%B8) | [설명](versions/final-paper.md) | [전체 비교](VERSIONS.md) |
+| **최종 원고** | [폴더](../%EB%85%BC%EB%AC%B8) | [설명](versions/final-paper.md) · [English](../en/docs/revisions/final-paper.md) | [전체 비교](VERSIONS.md) |
 
 | 차수·단계 | 주요 내용 | 자료 | 직전 비교 |
 | :---: | :--- | :---: | :---: |
-| <a id="layout18-table-1-row-1"></a> [최종 원고](versions/final-paper.md) | 스마트 장치의 카메라 모듈 영상을 정상·불량으로 분류할 때 YOLOv8·Vision Transformer·자체 CNN의 성능과 처리 비용을 비교한 7 쪽 연구 원고입니다. | [폴더](../%EB%85%BC%EB%AC%B8) | [전체 비교](VERSIONS.md) |
+| <a id="layout18-table-1-row-1"></a> [최종 원고](versions/final-paper.md) · [English](../en/docs/revisions/final-paper.md) | 스마트 장치의 카메라 모듈 영상을 정상·불량으로 분류할 때 YOLOv8·Vision Transformer·자체 CNN의 성능과 처리 비용을 비교한 7쪽 연구 원고입니다. | [폴더](../%EB%85%BC%EB%AC%B8) | [전체 비교](VERSIONS.md) |
 
 <a id="-자료-이용"></a>
 

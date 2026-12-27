@@ -92,7 +92,7 @@ Performance Comparison of Image-Based Deep Learning Models for Anomaly Detection
 | :--- | :---: |
 | **최종 논문 · 카메라 모듈 분류** | [작성·게재 상태](docs/%EB%85%BC%EB%AC%B8%EC%83%81%ED%83%9C.md) |
 
-[자료별 설명](docs/PAPERS.md) · [코드 차수와 변경 이력](docs/REVISION_INDEX.md)
+[자료별 설명](docs/PAPERS.md) · [코드 차수와 변경 이력](docs/REVISION_INDEX.md) · [English revision index](en/docs/REVISION_INDEX.md)
 
 <div id="️-차수별-프로젝트-안내"></div>
 
