@@ -1,6 +1,6 @@
 <!-- ky-reader:start -->
 <p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="final-paper.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Camera-Module-Anomaly-Project&amp;view=doc&amp;file=docs%2Fversions%2Ffinal-paper.md">웹에서 보기 ↗</a></p>
-<p><a href="#user-content-reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#user-content-reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#user-content-reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#user-content-reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#user-content-reading-level-5">LEVEL 5</a></p>
+<p><a href="#user-content-reading-level-1">레벨 1 · 입문</a> &nbsp;·&nbsp; <a href="#user-content-reading-level-2">레벨 2 · 초급</a> &nbsp;·&nbsp; <a href="#user-content-reading-level-3">레벨 3 · 중급</a> &nbsp;·&nbsp; <a href="#user-content-reading-level-4">레벨 4 · 고급</a> &nbsp;·&nbsp; <a href="#user-content-reading-level-5">레벨 5 · 전문가</a></p>
 <!-- ky-reader:end -->
 
 <a id="-최종-원고--카메라-모듈-정상불량-분류"></a>
